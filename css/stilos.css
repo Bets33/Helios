@@ -458,9 +458,6 @@ textarea {
     border-bottom: 3px solid rgba(192, 57, 43,1.0);
     transition: all linear .2s;
 	}
-    /* &:hover {
-      background: rgb(13, 141, 109);  
-    } */
     
     &:focus {
        outline: none; 
